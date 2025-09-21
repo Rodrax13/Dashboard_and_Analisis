@@ -11,6 +11,7 @@ Este Dashboard y análisis esta realizado con un conjunto de datos que refleja l
 ********Descripción del Proyecto********
 
 •	Extracción del informe en bruto desde Crime Data from 2020 to Present .csv No me permite adjuntar el archivo original de la fuente de datos por el peso, pero esla indicada en el link https://catalog.data.gov/dataset/crime-data-from-2020-to-present
+
 •	Importación a Excel desde consultas y cargado en tabla
 
 •	Debido a que la base de datos contiene 1.004.991 registros y es demasiado grande y no podía subirlo al repositorio de GitHub, he decidido para el ejercicio quedarme con los incidentes ocurridos en el segundo semestre de 2024.
